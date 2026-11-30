@@ -1,5 +1,269 @@
 [
  {
+  "date": "2026-11-30",
+  "operator_id": "virgin_games",
+  "operator": "Virgin Games",
+  "row": "virgin_games:welcome",
+  "offer": "Welcome offer",
+  "field": "terms_text",
+  "was": "ac17b3cb194c",
+  "now": "9dbc08bc931d",
+  "source_url": "https://www.virgingames.com/uk/casino-welcome-bonus",
+  "currency": "GBP",
+  "fragments": [
+   {
+    "removed": "*Click for full Rules.",
+    "added": "*T&Cs apply.",
+    "before": "Get 100 Free Spins* Join Now",
+    "after": "New members only, must opt in.",
+    "covered": false
+   },
+   {
+    "removed": "10p per spin.",
+    "added": "",
+    "before": "£10 on slots. 30 day expiry.",
+    "after": "Free Spins on GAME OF THRONES.",
+    "covered": false
+   },
+   {
+    "removed": "Inc. Play Responsibly. Gamebleaware.org.",
+    "added": "Inc., 10p per spin. Play Responsibly. GamCare.org.uk",
+    "before": "elements© & ™ Home Box Office,",
+    "after": "18+ Claim your casino welcome bonus",
+    "covered": false
+   }
+  ],
+  "market": "UK"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "jackpotjoy",
+  "operator": "Jackpotjoy",
+  "row": "jackpotjoy:welcome",
+  "offer": "Welcome offer",
+  "field": "eligible_games",
+  "was": "Fishin Frenzy The Big Catch 2",
+  "now": "—",
+  "source_url": "https://www.jackpotjoy.com/",
+  "currency": "GBP",
+  "fragments": [],
+  "market": "UK"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "jackpotjoy",
+  "operator": "Jackpotjoy",
+  "row": "jackpotjoy:welcome",
+  "offer": "Welcome offer",
+  "field": "terms_text",
+  "was": "33474a4bd1be",
+  "now": "295cff020ae7",
+  "source_url": "https://www.jackpotjoy.com/",
+  "currency": "GBP",
+  "fragments": [
+   {
+    "removed": "Not valid with other Welcome Offer(s). Min £10 deposit & £10 wager on slots game(s). 30 day expiry from deposit. Free Spins: on Fishin",
+    "added": "Deposit & wager min. £10 on slots. 30 day expiry. Free Spins on Fishin'",
+    "before": "New members only, must opt in.",
+    "after": "Frenzy The Big Catch 2. 1p",
+    "covered": false
+   },
+   {
+    "removed": "2. 1p coin size, 10 lines. Play Responsibly. GambleAware.org.",
+    "added": "2, 10p per spin. Play Responsibly. GamCare.org.uk",
+    "before": "on Fishin Frenzy The Big Catch",
+    "after": "18+",
+    "covered": false
+   }
+  ],
+  "market": "UK"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "ca3fa076b3db",
+  "now": "a40c51a324b3",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "0.00033",
+    "added": "0.00034",
+    "before": "LTC, # DOGE, # ETH, or",
+    "after": "BTC (or currency equivalent) into your",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "min_deposit",
+  "was": "0.00032",
+  "now": "0.00034",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "max_bet",
+  "was": "0.000016",
+  "now": "0.000017",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "fb36fda73688",
+  "now": "2c92f3e7a842",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "0.32",
+    "added": "0.34",
+    "before": "any part of welcome bonus is",
+    "after": "mBTC. a) First deposit bonus: 100%",
+    "covered": false
+   },
+   {
+    "removed": "16",
+    "added": "17",
+    "before": "any bonus from Welcome Package is",
+    "after": "μBTC. All bonuses (unless otherwise specified)",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "min_deposit",
+  "was": "0.00032",
+  "now": "0.00034",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "max_bet",
+  "was": "0.000016",
+  "now": "0.000017",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "min_deposit",
+  "was": "0.00032",
+  "now": "0.00034",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "max_bet",
+  "was": "0.000016",
+  "now": "0.000017",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "min_deposit",
+  "was": "0.00032",
+  "now": "0.00034",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "max_bet",
+  "was": "0.000016",
+  "now": "0.000017",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-11-30",
+  "operator_id": "mbit",
+  "operator": "mBit Casino",
+  "row": "mbit:welcome-package#Deposit 1 of 3",
+  "offer": "Deposit 1 of 3",
+  "field": "terms_text",
+  "was": "54b2fcfa360c",
+  "now": "cd81bda0f5be",
+  "source_url": "https://www.mbitcasino.io/promotions/crypto-welcome-bonus",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "Black Friday",
+    "added": "Cyber Monday",
+    "before": "More 2nd Deposit Offer Read More",
+    "after": "Offer Read More 3rd Deposit Offer",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
   "date": "2026-11-29",
   "operator_id": "bitstarz",
   "operator": "BitStarz",
