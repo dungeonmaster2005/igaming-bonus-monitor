@@ -1,5 +1,296 @@
 [
  {
+  "date": "2026-12-03",
+  "operator_id": "mrq",
+  "operator": "MrQ",
+  "row": "mrq:first-deposit-spins",
+  "offer": "Welcome offer",
+  "field": "free_spins",
+  "was": "100",
+  "now": "200",
+  "source_url": "https://mrq.com/promotions/first-deposit-spins",
+  "currency": "GBP",
+  "fragments": [],
+  "market": "UK"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "mrq",
+  "operator": "MrQ",
+  "row": "mrq:first-deposit-spins",
+  "offer": "Welcome offer",
+  "field": "total_reward_value",
+  "was": "10",
+  "now": "20",
+  "source_url": "https://mrq.com/promotions/first-deposit-spins",
+  "currency": "GBP",
+  "fragments": [],
+  "market": "UK"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "mrq",
+  "operator": "MrQ",
+  "row": "mrq:first-deposit-spins",
+  "offer": "Welcome offer",
+  "field": "terms_text",
+  "was": "910d929b8a65",
+  "now": "5abb6ee117cc",
+  "source_url": "https://mrq.com/promotions/first-deposit-spins",
+  "currency": "GBP",
+  "fragments": [
+   {
+    "removed": "100",
+    "added": "200",
+    "before": "What will I get?",
+    "after": "Free Spins on Big Bass Splash",
+    "covered": true
+   },
+   {
+    "removed": "£10",
+    "added": "£20",
+    "before": "£10+. Each spin's worth 10p (that's",
+    "after": "of pure playtime on the house).",
+    "covered": true
+   },
+   {
+    "removed": "100",
+    "added": "200",
+    "before": "your ticket in. Step 3: Spin",
+    "after": "times on Big Bass Splash and",
+    "covered": true
+   },
+   {
+    "removed": "100",
+    "added": "200",
+    "before": "deposit £10+ MrQ will give you",
+    "after": "free spins on one of our",
+    "covered": true
+   },
+   {
+    "removed": "100",
+    "added": "200",
+    "before": "of £10. Qualifying customers will receive",
+    "after": "free spins on Big Bass Splash",
+    "covered": true
+   },
+   {
+    "removed": "to those customers who are the intended recipient of this communication only and",
+    "added": "",
+    "before": "the game provider. This offer applies",
+    "after": "on a per customer basis unless",
+    "covered": false
+   },
+   {
+    "removed": "1OO Free Spins *100",
+    "added": "2OO Free Spins *200",
+    "before": "General Terms and Conditions will apply.",
+    "after": "Free Spins credited upon your first",
+    "covered": false
+   }
+  ],
+  "market": "UK"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "ca3fa076b3db",
+  "now": "e99040e7c4d2",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "0.00033",
+    "added": "0.00036",
+    "before": "LTC, # DOGE, # ETH, or",
+    "after": "BTC (or currency equivalent) into your",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "min_deposit",
+  "was": "0.00034",
+  "now": "0.00032",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "max_bet",
+  "was": "0.000017",
+  "now": "0.000016",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "2c92f3e7a842",
+  "now": "fb36fda73688",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "0.34",
+    "added": "0.32",
+    "before": "any part of welcome bonus is",
+    "after": "mBTC. a) First deposit bonus: 100%",
+    "covered": false
+   },
+   {
+    "removed": "17",
+    "added": "16",
+    "before": "any bonus from Welcome Package is",
+    "after": "μBTC. All bonuses (unless otherwise specified)",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "min_deposit",
+  "was": "0.00034",
+  "now": "0.00032",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "max_bet",
+  "was": "0.000017",
+  "now": "0.000016",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "min_deposit",
+  "was": "0.00034",
+  "now": "0.00032",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "max_bet",
+  "was": "0.000017",
+  "now": "0.000016",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "min_deposit",
+  "was": "0.00034",
+  "now": "0.00032",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "sevenbit",
+  "operator": "7Bit Casino",
+  "row": "sevenbit:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "max_bet",
+  "was": "0.000017",
+  "now": "0.000016",
+  "source_url": "https://7bitcasino.com/bonus-terms",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-03",
+  "operator_id": "mbit",
+  "operator": "mBit Casino",
+  "row": "mbit:welcome-package#Deposit 1 of 3",
+  "offer": "Deposit 1 of 3",
+  "field": "terms_text",
+  "was": "289016ed0d07",
+  "now": "b5890fe917d8",
+  "source_url": "https://www.mbitcasino.io/promotions/crypto-welcome-bonus",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "",
+    "added": "Mission Control",
+    "before": "Promotions Rewards Spin To Win Shop",
+    "after": "Sign In Register close Crypto Welcome",
+    "covered": false
+   },
+   {
+    "removed": "Play On Telegram Read More Rewards Shop",
+    "added": "Winter Wonders Calendar Read More Play On Telegram",
+    "before": "More TaDa Christmas Tournament Read More",
+    "after": "Read More See All Promotions Crypto",
+    "covered": false
+   },
+   {
+    "removed": "",
+    "added": "Mission Control",
+    "before": "Promotions Rewards Spin To Win Shop",
+    "after": "Sign In Register Terms and Conditions",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
   "date": "2026-12-02",
   "operator_id": "netbet_uk",
   "operator": "NetBet",
