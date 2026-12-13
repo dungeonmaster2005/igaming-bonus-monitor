@@ -1,5 +1,338 @@
 [
  {
+  "date": "2026-12-13",
+  "operator_id": "spin_genie",
+  "operator": "Spin Genie",
+  "row": "spin_genie:welcome-choice#Choice A",
+  "offer": "Choice A: 120 free spins (default)",
+  "field": "terms_text",
+  "was": "5fb08fe43878",
+  "now": "4e6bc18a33ac",
+  "source_url": "https://www.spingenie.com/promotions/free-spins/",
+  "currency": "GBP",
+  "fragments": [
+   {
+    "removed": "",
+    "added": "Automatically credited on 1st Deposit (min £10). Game: Book of Dead, Spin Value: £0.1. WR 10x free spin winnings (Slots only). Max bet: 10% (min £0.1) of the free spins winnings or £5 (lowest applies).",
+    "before": "spins winnings or £5 (lowest applies).",
+    "after": "",
+    "covered": false
+   }
+  ],
+  "market": "UK"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "min_deposit",
+  "was": "—",
+  "now": "0.0002",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "9fa36a447018",
+  "now": "b10bb503f469",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "CA$2,000 or",
+    "added": "",
+    "before": "offer an amazing welcome package of",
+    "after": "5BTC + 180 free spins. If",
+    "covered": false
+   },
+   {
+    "removed": "CA$400 or 1BTC",
+    "added": "1 BTC",
+    "before": "give you a 100% up to",
+    "after": "+ 180 Free Spins. The match",
+    "covered": false
+   },
+   {
+    "removed": "CA$40.",
+    "added": "0.0002 BTC.",
+    "before": "you gotta do is put in",
+    "after": "Speaking of value and maximizing play",
+    "covered": false
+   },
+   {
+    "removed": "CA$40",
+    "added": "0.0002 BTC",
+    "before": "Besides, what do you get for",
+    "after": "these days? A cinema ticket, popcorn,",
+    "covered": false
+   },
+   {
+    "removed": "CA$400 or 1BTC.",
+    "added": "1 BTC.",
+    "before": "we'll give you 50% up to",
+    "after": "Then for your Third Deposit, you'll",
+    "covered": false
+   },
+   {
+    "removed": "CA$800 or 2BTC.",
+    "added": "2 BTC.",
+    "before": "you'll get another 50% up to",
+    "after": "For the 4th Welcome Deposit offer,",
+    "covered": false
+   },
+   {
+    "removed": "CA$400 or 1BTC.",
+    "added": "1 BTC.",
+    "before": "double this to 100% up to",
+    "after": "How's that for a warm welcome?",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "qualifying_amount",
+  "was": "—",
+  "now": "2",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "currency",
+  "was": "—",
+  "now": "BTC",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "max_bonus",
+  "was": "—",
+  "now": "1",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 2 of 4",
+  "offer": "Deposit 2 of 4",
+  "field": "total_reward_value",
+  "was": "—",
+  "now": "1",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "qualifying_amount",
+  "was": "—",
+  "now": "4",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "currency",
+  "was": "—",
+  "now": "BTC",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "max_bonus",
+  "was": "—",
+  "now": "2",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 3 of 4",
+  "offer": "Deposit 3 of 4",
+  "field": "total_reward_value",
+  "was": "—",
+  "now": "2",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "qualifying_amount",
+  "was": "—",
+  "now": "1",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "currency",
+  "was": "—",
+  "now": "BTC",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "max_bonus",
+  "was": "—",
+  "now": "1",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 4 of 4",
+  "offer": "Deposit 4 of 4",
+  "field": "total_reward_value",
+  "was": "—",
+  "now": "1",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "mbit",
+  "operator": "mBit Casino",
+  "row": "mbit:welcome-package#Deposit 1 of 3",
+  "offer": "Deposit 1 of 3",
+  "field": "terms_text",
+  "was": "bec3ca08b124",
+  "now": "9d7fecd2ee37",
+  "source_url": "https://www.mbitcasino.io/promotions/crypto-welcome-bonus",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "Spins Up to 1 BTC 30",
+    "after": "(or crypto equivalent) 2nd Deposit 100%",
+    "covered": false
+   },
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) 3rd Deposit 125%",
+    "covered": false
+   },
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) How to Claim",
+    "covered": false
+   },
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "make your first deposit of 30",
+    "after": "or crypto equivalent, and your bonus",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-13",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "terms_text",
+  "was": "cfba289d681f",
+  "now": "882fae82b870",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [
+   {
+    "removed": "Copyright www.katsubet.com is owned and operated by Kika Technology B.V. that is incorporated under the laws of Curacao with company registration number 164980 and having its registered address at Zuikertuintjeweg Z/N, Willemstad, Curaçao. This website is licensed and authorized by the Curaçao Gaming Authority (license no.OGL/2023/147/0081). 2026 © katsubet.com All rights reserved.",
+    "added": "",
+    "before": "The most popular cryptocurrencies are available",
+    "after": "",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
   "date": "2026-12-12",
   "operator_id": "monopoly_casino",
   "operator": "Monopoly Casino",
