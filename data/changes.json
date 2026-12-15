@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-15",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "b10bb503f469",
+  "now": "7086e967865c",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "",
+    "added": "Instant crypto cashouts Who operates BitStarz Play responsibly Frequently asked questions",
+    "before": "warm welcome? Four deposits, four bonuses:",
+    "after": "First deposit: 100% up to EUR",
+    "covered": false
+   },
+   {
+    "removed": "0.00042",
+    "added": "0.00044",
+    "before": "LTC, # DOGE, # ETH, or",
+    "after": "BTC (or currency equivalent) into your",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-15",
+  "operator_id": "mbit",
+  "operator": "mBit Casino",
+  "row": "mbit:welcome-package#Deposit 1 of 3",
+  "offer": "Deposit 1 of 3",
+  "field": "terms_text",
+  "was": "9d7fecd2ee37",
+  "now": "bec3ca08b124",
+  "source_url": "https://www.mbitcasino.io/promotions/crypto-welcome-bonus",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "Spins Up to 1 BTC 30",
+    "after": "(or crypto equivalent) 2nd Deposit 100%",
+    "covered": false
+   },
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) 3rd Deposit 125%",
+    "covered": false
+   },
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) How to Claim",
+    "covered": false
+   },
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "make your first deposit of 30",
+    "after": "or crypto equivalent, and your bonus",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
   "date": "2026-12-13",
   "operator_id": "spin_genie",
   "operator": "Spin Genie",
