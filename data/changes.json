@@ -1,6 +1,71 @@
 [
  {
   "date": "2026-12-16",
+  "operator_id": "netbet_uk",
+  "operator": "NetBet",
+  "row": "netbet_uk:welcome-bonus-100",
+  "offer": "Welcome offer",
+  "field": "offer_end_date",
+  "was": "2026-12-31",
+  "now": "—",
+  "source_url": "https://casino.netbet.co.uk/welcome-bonus-100",
+  "currency": "GBP",
+  "fragments": [],
+  "market": "UK"
+ },
+ {
+  "date": "2026-12-16",
+  "operator_id": "netbet_uk",
+  "operator": "NetBet",
+  "row": "netbet_uk:welcome-bonus-100",
+  "offer": "Welcome offer",
+  "field": "terms_text",
+  "was": "3ce446327327",
+  "now": "c4cd5215cdf3",
+  "source_url": "https://casino.netbet.co.uk/welcome-bonus-100",
+  "currency": "GBP",
+  "fragments": [
+   {
+    "removed": "31 December 2026.",
+    "added": "7 January 2027.",
+    "before": "2026 until 11.59am GMT on Thursday",
+    "after": "How does it work? Opt-in under",
+    "covered": false
+   },
+   {
+    "removed": "31/12.",
+    "added": "07/01.",
+    "before": "Conditions . New customers only, ends",
+    "after": "£10 min deposit. Opt-in under Quests",
+    "covered": false
+   }
+  ],
+  "market": "UK"
+ },
+ {
+  "date": "2026-12-16",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "92f7f0934328",
+  "now": "56ee2f72efa1",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "0.00045",
+    "added": "0.00047",
+    "before": "LTC, # DOGE, # ETH, or",
+    "after": "BTC (or currency equivalent) into your",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-16",
   "operator_id": "bitstarz",
   "operator": "BitStarz",
   "row": "bitstarz:welcome-package#Deposit 1 of 4",
