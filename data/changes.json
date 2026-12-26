@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-26",
+  "operator_id": "mbit",
+  "operator": "mBit Casino",
+  "row": "mbit:welcome-package#Deposit 1 of 3",
+  "offer": "Deposit 1 of 3",
+  "field": "terms_text",
+  "was": "dca1fdd37ffe",
+  "now": "525417508232",
+  "source_url": "https://www.mbitcasino.io/promotions/crypto-welcome-bonus",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "Spins Up to 1 BTC 30",
+    "after": "(or crypto equivalent) 2nd Deposit 100%",
+    "covered": false
+   },
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) 3rd Deposit 125%",
+    "covered": false
+   },
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) How to Claim",
+    "covered": false
+   },
+   {
+    "removed": "USDT",
+    "added": "EUR",
+    "before": "make your first deposit of 30",
+    "after": "or crypto equivalent, and your bonus",
+    "covered": false
+   },
+   {
+    "removed": "Winter Wonders Calendar Read More",
+    "added": "",
+    "before": "More 3rd Deposit Offer Read More",
+    "after": "TaDa Christmas Tournament Read More Winter",
+    "covered": false
+   },
+   {
+    "removed": "",
+    "added": "Read More Winner Wonderland",
+    "before": "Christmas Tournament Read More Winter Boost",
+    "after": "Read More See All Promotions Crypto",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
   "date": "2026-12-25",
   "operator_id": "bitstarz",
   "operator": "BitStarz",
