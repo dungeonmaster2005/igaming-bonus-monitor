@@ -1,5 +1,204 @@
 [
  {
+  "date": "2026-12-30",
+  "operator_id": "bitstarz",
+  "operator": "BitStarz",
+  "row": "bitstarz:welcome-package#Deposit 1 of 4",
+  "offer": "Deposit 1 of 4",
+  "field": "terms_text",
+  "was": "ca9efcbb3eeb",
+  "now": "d5bf1bd5aadc",
+  "source_url": "https://www.bitstarz.com/promotions",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "0.00042",
+    "added": "0.00041",
+    "before": "LTC, # DOGE, # ETH, or",
+    "after": "BTC (or currency equivalent) into your",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "mbit",
+  "operator": "mBit Casino",
+  "row": "mbit:welcome-package#Deposit 1 of 3",
+  "offer": "Deposit 1 of 3",
+  "field": "terms_text",
+  "was": "525417508232",
+  "now": "2d4b1e81706b",
+  "source_url": "https://www.mbitcasino.io/promotions/crypto-welcome-bonus",
+  "currency": "BTC",
+  "fragments": [
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "Spins Up to 1 BTC 30",
+    "after": "(or crypto equivalent) 2nd Deposit 100%",
+    "covered": false
+   },
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) 3rd Deposit 125%",
+    "covered": false
+   },
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "Spins Up to 1.5 BTC 30",
+    "after": "(or crypto equivalent) How to Claim",
+    "covered": false
+   },
+   {
+    "removed": "EUR",
+    "added": "USDT",
+    "before": "make your first deposit of 30",
+    "after": "or crypto equivalent, and your bonus",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "qualifying_action",
+  "was": "—",
+  "now": "deposit",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "qualifying_amount",
+  "was": "—",
+  "now": "1",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "min_deposit",
+  "was": "—",
+  "now": "1",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "promo_code",
+  "was": "—",
+  "now": "1BET",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "currency",
+  "was": "—",
+  "now": "USD",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "free_spins",
+  "was": "—",
+  "now": "50",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "wagering_multiplier",
+  "was": "—",
+  "now": "50",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "wagering_applies_to",
+  "was": "—",
+  "now": "winnings",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [],
+  "market": "crypto"
+ },
+ {
+  "date": "2026-12-30",
+  "operator_id": "katsubet",
+  "operator": "KatsuBet",
+  "row": "katsubet:1bet#First deposit",
+  "offer": "First deposit",
+  "field": "terms_text",
+  "was": "e3b0c44298fc",
+  "now": "882fae82b870",
+  "source_url": "https://www.katsubet.com/bonus-terms",
+  "currency": "USD",
+  "fragments": [
+   {
+    "removed": "",
+    "added": "KatsuBet JOIN NOW! Sign in PLAY WITH 50 FREE SPINS 1BET Get bonus JUST FOR $1 Instant transactions Enhanced security 24/7 Customer support Bonus on first deposit Make a $1 deposit, enter promo code 1BET, and get 50 free spins on top slots. No long forms, no waiting. Your spins are ready in seconds. . $1 Min deposit 50 Free Spins 50 Wager for FS The most popular cryptocurrencies are available",
+    "before": "",
+    "after": "",
+    "covered": false
+   }
+  ],
+  "market": "crypto"
+ },
+ {
   "date": "2026-12-29",
   "operator_id": "bitstarz",
   "operator": "BitStarz",
